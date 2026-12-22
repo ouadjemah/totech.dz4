@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#FAF9FA"/>
+      <stop offset="100%" stop-color="#EFEFF2"/>
+    </radialGradient>
+    <linearGradient id="mouseShell" x1="270" y1="130" x2="520" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#333742"/>
+      <stop offset="40%" stop-color="#1E2128"/>
+      <stop offset="100%" stop-color="#0F1115"/>
+    </linearGradient>
+    <linearGradient id="mouseHighlight" x1="310" y1="150" x2="460" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4B5160" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1E2128" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="sh" x="220" y="110" width="360" height="580" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#0A0C10" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="670" rx="145" ry="22" fill="#000000" opacity="0.1"/>
+  <g filter="url(#sh)" transform="rotate(-8 400 400)">
+    <!-- Body -->
+    <path d="M400 140 C486 140, 535 208, 532 332 C530 436, 520 536, 492 598 C472 642, 438 660, 400 660 C362 660, 326 642, 306 598 C278 536, 266 432, 268 332 C270 208, 316 140, 400 140 Z" fill="url(#mouseShell)"/>
+    <!-- Ergonomic left/right click contour -->
+    <path d="M400 144 C478 144, 522 204, 522 315 C455 322, 345 322, 278 315 C278 204, 322 144, 400 144 Z" fill="url(#mouseHighlight)"/>
+    <!-- Split line -->
+    <line x1="400" y1="142" x2="400" y2="320" stroke="#0C0D10" stroke-width="4"/>
+    <!-- Metallic scroll wheel with burgundy inner ring -->
+    <rect x="387" y="196" width="26" height="66" rx="13" fill="#0B0D10"/>
+    <rect x="390" y="200" width="20" height="58" rx="10" fill="#5A606E"/>
+    <rect x="393" y="205" width="14" height="48" rx="7" fill="#2A2E37"/>
+    <line x1="393" y1="216" x2="407" y2="216" stroke="#800B20" stroke-width="2.5"/>
+    <line x1="393" y1="228" x2="407" y2="228" stroke="#800B20" stroke-width="2.5"/>
+    <line x1="393" y1="240" x2="407" y2="240" stroke="#800B20" stroke-width="2.5"/>
+    <!-- DPI button -->
+    <rect x="394" y="276" width="12" height="22" rx="6" fill="#2C303A" stroke="#484E5D" stroke-width="1.5"/>
+    <!-- Subtle side thumb buttons -->
+    <rect x="263" y="316" width="7" height="44" rx="3.5" fill="#2C303A"/>
+    <rect x="264" y="368" width="7" height="44" rx="3.5" fill="#2C303A"/>
+    <!-- Minimalist burgundy LED line -->
+    <circle cx="400" cy="596" r="4" fill="#A3112A"/>
+  </g>
+</svg>

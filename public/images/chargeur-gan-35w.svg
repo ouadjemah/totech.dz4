@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#FAF9FA"/>
+      <stop offset="100%" stop-color="#EFEFF2"/>
+    </radialGradient>
+    <linearGradient id="bodyWhite" x1="250" y1="190" x2="550" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F2F3F6"/>
+      <stop offset="100%" stop-color="#DFE2E8"/>
+    </linearGradient>
+    <linearGradient id="sideFace" x1="470" y1="220" x2="570" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5E7EC"/>
+      <stop offset="100%" stop-color="#C8CCD4"/>
+    </linearGradient>
+    <filter id="sh" x="180" y="160" width="440" height="490" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#111317" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="615" rx="165" ry="24" fill="#000000" opacity="0.09"/>
+  <g filter="url(#sh)">
+    <!-- EU plug pins at left/bottom -->
+    <rect x="218" y="346" width="52" height="22" rx="11" fill="#D5D8E0" stroke="#A6ACB8" stroke-width="2"/>
+    <rect x="218" y="424" width="52" height="22" rx="11" fill="#D5D8E0" stroke="#A6ACB8" stroke-width="2"/>
+    <rect x="262" y="324" width="38" height="146" rx="16" fill="#2A2E37"/>
+    <!-- Charger brick body -->
+    <rect x="288" y="232" width="222" height="330" rx="34" fill="url(#bodyWhite)" stroke="#E3E6EC" stroke-width="2"/>
+    <path d="M482 234 L548 258 C562 263, 570 276, 570 291 L570 508 C570 523, 561 536, 547 541 L486 560 Z" fill="url(#sideFace)"/>
+    <!-- Front face plate -->
+    <rect x="498" y="254" width="60" height="284" rx="18" fill="#F8F9FB" stroke="#D7DBE2" stroke-width="2"/>
+    <!-- Dual USB-C Ports -->
+    <rect x="514" y="334" width="28" height="52" rx="14" fill="#1C1F26" stroke="#800B20" stroke-width="2.5"/>
+    <rect x="525" y="346" width="6" height="28" rx="3" fill="#636976"/>
+    <rect x="514" y="408" width="28" height="52" rx="14" fill="#1C1F26" stroke="#800B20" stroke-width="2.5"/>
+    <rect x="525" y="420" width="6" height="28" rx="3" fill="#636976"/>
+    <!-- Subtle GaN burgundy LED dot -->
+    <circle cx="528" cy="300" r="5" fill="#800B20"/>
+    <!-- Minimalist emblem lines on main face -->
+    <rect x="334" y="368" width="96" height="6" rx="3" fill="#E3E6EC"/>
+    <rect x="334" y="384" width="64" height="6" rx="3" fill="#E3E6EC"/>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#FAF9FA"/>
+      <stop offset="100%" stop-color="#EFEFF2"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A3D45"/>
+      <stop offset="50%" stop-color="#1E2026"/>
+      <stop offset="100%" stop-color="#111317"/>
+    </linearGradient>
+    <linearGradient id="tip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E5E7EB"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#B9BEC8"/>
+    </linearGradient>
+    <filter id="sh" x="100" y="120" width="600" height="580" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#111317" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="655" rx="220" ry="26" fill="#000000" opacity="0.08"/>
+  <g filter="url(#sh)">
+    <!-- Coiled braided red/burgundy cable loops -->
+    <circle cx="400" cy="390" r="185" stroke="#7E0D21" stroke-width="20"/>
+    <circle cx="400" cy="390" r="185" stroke="#B61C38" stroke-width="8" stroke-dasharray="14 10"/>
+    <circle cx="400" cy="390" r="158" stroke="#68091A" stroke-width="18"/>
+    <circle cx="400" cy="390" r="158" stroke="#9E132C" stroke-width="7" stroke-dasharray="14 10"/>
+    <circle cx="400" cy="390" r="132" stroke="#850E23" stroke-width="17"/>
+    <circle cx="400" cy="390" r="132" stroke="#C52441" stroke-width="6" stroke-dasharray="14 10"/>
+    <!-- Cable organizer strap -->
+    <rect x="380" y="190" width="40" height="92" rx="10" fill="#1A1D24"/>
+    <rect x="386" y="218" width="28" height="36" rx="4" fill="#800B20"/>
+    <!-- Left connector tail (USB-C) -->
+    <path d="M235 478 C185 520, 175 562, 165 590" stroke="#7E0D21" stroke-width="18" stroke-linecap="round"/>
+    <path d="M235 478 C185 520, 175 562, 165 590" stroke="#B61C38" stroke-width="6" stroke-dasharray="12 8" stroke-linecap="round"/>
+    <g transform="translate(148,598) rotate(32)">
+      <rect x="-15" y="-26" width="30" height="44" rx="7" fill="url(#metal)"/>
+      <rect x="-15" y="-8" width="30" height="6" fill="#800B20"/>
+      <rect x="-10" y="18" width="20" height="24" rx="6" fill="url(#tip)"/>
+      <rect x="-6" y="24" width="12" height="4" rx="2" fill="#2A2E38"/>
+    </g>
+    <!-- Right connector tail (Fast Charge) -->
+    <path d="M565 478 C615 520, 625 562, 635 590" stroke="#7E0D21" stroke-width="18" stroke-linecap="round"/>
+    <path d="M565 478 C615 520, 625 562, 635 590" stroke="#B61C38" stroke-width="6" stroke-dasharray="12 8" stroke-linecap="round"/>
+    <g transform="translate(652,598) rotate(-32)">
+      <rect x="-15" y="-26" width="30" height="44" rx="7" fill="url(#metal)"/>
+      <rect x="-15" y="-8" width="30" height="6" fill="#800B20"/>
+      <rect x="-10" y="18" width="20" height="24" rx="6" fill="url(#tip)"/>
+      <rect x="-6" y="24" width="12" height="4" rx="2" fill="#2A2E38"/>
+    </g>
+  </g>
+</svg>
